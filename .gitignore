@@ -52,9 +52,9 @@ Thumbs.db
 temp_*.csv
 temp_*.png
 
-# Outputs (opcional - remova se quiser versionar os resultados)
-outputs/*.png
-outputs/*.csv
-
-# Data files (opcional - remova se quiser versionar os dados)
-data/cells_simulated.csv
+# Test files and duplicates
+test_*
+*_corrected.py
+config.py
+run_*.sh
+setup.sh
